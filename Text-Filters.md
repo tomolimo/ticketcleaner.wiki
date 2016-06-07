@@ -31,7 +31,7 @@ Depending on the type of Ticket Description you have: Text or rich text for help
 
 filter for text:
 
-[[images/Ticket Cleaner - Filters - Main TX.png]]
+[[images/Ticket Cleaner - Filters - Main TXT.png]]
 
 filter for HTML (rich text):
 
