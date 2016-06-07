@@ -56,4 +56,4 @@ by:
 The only differences are the space ' ' in the line $value = preg_replace($specialfilter, ' ', $value); and $value = preg_replace($search, ' ', $value); which is replaced by an empty string.
 
 See: following post in GLPI Forum: http://www.glpi-project.org/forum/viewtopic.php?id=35175
-And see the patch for this file: [[HTML patch]]
+And see the patch for this file: 
