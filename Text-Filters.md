@@ -25,6 +25,18 @@ You have the following kind of signature:
 
 [[images/signature example.png]]
 
+And you want to filter out the text from `the company` to `prohibited.`
+
+Depending on the type of Ticket Description you have: Text or rich text for helpdesk: the filters will not be the same.
+
+filter for text:
+
+[[images/Ticket Cleaner - Filters - Main TXT2.png]]
+
+filter for HTML (rich text):
+
+[[images/Ticket Cleaner - Filters - Main HTML.png]]
+
 You may also use this type to define what replacements should be made inside Tickets and Followups descriptions.
 
 1. Example: you want to replace three (or more) empty lines by only two...
