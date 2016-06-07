@@ -19,7 +19,7 @@ It's advised to set a name and comments for each filter.
 
 Let's see an example of filter now:
 
-1. Example
+## Example of signature
 
 You have the following kind of signature:
 
@@ -39,11 +39,11 @@ filter for HTML (rich text):
 
 You may also use this type to define what replacements should be made inside Tickets and Followups descriptions.
 
-1. Example: you want to replace three (or more) empty lines by only two...
+## Example: you want to replace three (or more) empty lines by only two...
 
-    regexp: /(\\r\\n){3,}/ui
+    regexp: `/(\\r\\n){3,}/ui`
 
-    replacement: \r\n\r\n
+    replacement: `\r\n\r\n`
 
 The order is used to define order of replacements
 
