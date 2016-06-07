@@ -4,6 +4,7 @@ They are based on PHP regular expressions (regexp). The regexp filters can be ca
 Ticket Cleaner Plugin internal mechanism is based on preg_replace() PHP function (refer to PHP online help for more details)
 
 Text Filter Types There are several different types of Text filters:
+
 1. Filter type = 'Description', for ticket content (i.e.: ticket description)
 1. Filter type = 'Title', for ticket titles
 
