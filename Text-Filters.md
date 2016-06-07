@@ -25,9 +25,9 @@ You may also use this type to define what replacements should be made inside Tic
 
 Example: you want to replace three (or more) empty lines by only two...
 
-regexp: "/(\\r\\n){3,}/ui"
+    regexp: /(\\r\\n){3,}/ui
 
-replacement: "\r\n\r\n"
+    replacement: \r\n\r\n
 
 The order is used to define order of replacements
 
