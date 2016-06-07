@@ -17,6 +17,8 @@ Copy the folder 'ticketcleaner' into the 'plugins' folder of GLPI installation. 
 
 Don't forget to install it and enable it from GLPI Plugins setup page.
 
+## Filters
+
 For Text cleaning
 See this section to learn how to create [[Text Filters]].
 Special patch to apply when using eMail server in HTML mode: patch for [[HTML clean()]] function.
@@ -30,8 +32,3 @@ The plugin will use these Sha1 signatures to exclude any images attached to (or 
 For each picture file (excluded or not) attached to (or embedded into) emails a notice will be logged into the 'TicketCleaner' log files. This notice will indicate which file is excluded or not.
 Beware that this log file may grow and may become large enough to prevent correct running of GLPI: then check the size of this file on a regular time basis in order to prevent any stop of GLPI (you may also use the Circular Log core feature).
 
-## Ticket Content filters
-
-## Ticket Title filters
-
-## Ticket Pictures filters
