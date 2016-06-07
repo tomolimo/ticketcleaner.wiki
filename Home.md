@@ -19,7 +19,7 @@ Don't forget to install it and enable it from GLPI Plugins setup page.
 
 For Text cleaning
 See this section to learn how to create [[Text Filters]].
-Special patch to apply when using eMail server in HTML mode: patch for HTML clean() function.
+Special patch to apply when using eMail server in HTML mode: patch for [[HTML clean()]] function.
 
 For Image cleaning
 Image cleaning mechanism uses a sub-folder inside 'ticketcleaner' folder. This sub-folder is named 'pictures'.
