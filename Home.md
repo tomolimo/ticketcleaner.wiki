@@ -18,7 +18,7 @@ Copy the folder 'ticketcleaner' into the 'plugins' folder of GLPI installation. 
 Don't forget to install it and enable it from GLPI Plugins setup page.
 
 For Text cleaning
-See this section to learn how to create Text Filters.
+See this section to learn how to create [[Text Filters]].
 Special patch to apply when using eMail server in HTML mode: patch for HTML clean() function.
 
 For Image cleaning
