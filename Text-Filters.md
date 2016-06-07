@@ -17,6 +17,8 @@ It's possible to define if a filter is active or not.
 
 It's advised to set a name and comments for each filter.
 
+Note: most of the time you'll need to test your regex. For this I advise you to use an online regex tester like https://regex101.com/#pcre, See [[Debug filters]].
+
 Let's see an example of filter now:
 
 ## Example of signature
