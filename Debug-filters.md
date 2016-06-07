@@ -1,0 +1,33 @@
+## How to debug (test) filters?
+
+The plugin implements a debug feature that permit to trace filter actions on ticket content.
+
+To activate this mode, you switch GLPi into 'Debug mode' (only 'super-admin' can do that).
+
+And the result of this is that each time a filter is applied it will trace into the 'TicketCleaner.log' file (which is in glpi `/files/_log/` folder) the result of the filter.
+
+## Example:
+
+if the signature is something like:
+
+> **Someone Someone**
+
+> GLPI Development
+
+> company (“the Company”) 
+ 
+
+> _No employee or agent of the Company is authorized to enter into any legally binding Agreement by e-mail or by any other electronic means unless that Agreement is expressly confirmed as part of a final contract issued in writing by an authorized Representative of the Company. is used as a trademark. In any cases the Company’s General Terms and Conditions and any other documents referred in the Company’s offer shall exclusively apply to business relationships. This message and any attachments are confidential, for the exclusive use of the addressee and may be legally privileged. Any other distribution, use or reproduction is unauthorized and prohibited._
+
+
+Then you may get in the TicketCleaner.log file something like:
+
+> 2016-06-07 11:33:00 [2@FRY07689]
+> <br>	Initial text content: \<p>blablablabla\</p>\r\n\<p> \</p>\r\n\<p>blablabla\</p>\r\n\<p> \</p>\r\n\<p>\<strong>someone someone \</strong>\<br />GLPI Development\</p>\r\n\<p>company (“the Company”) \<br /> \</p>\r\n\<p>\<em>No employee or agent of the Company is authorized to enter into any legally binding Agreement by e-mail or by any other electronic means unless that Agreement is expressly confirmed as part of a final contract issued in writing by an authorized Representative of the Company. is used as a trademark. In any cases the Company’s General Terms and Conditions and any other documents referred in the Company’s offer shall exclusively apply to business relationships. This message and any attachments are confidential, for the exclusive use of the addressee and may be legally privileged. Any other distribution, use or reproduction is unauthorized and prohibited.\</em>\</p>\r\n\<p> \</p>
+
+> 2016-06-07 11:33:00 [2@FRY07689]
+> <br>	After filter: Main TXT	 text: \<p>blablablabla\</p>\r\n\<p> \</p>\r\n\<p>blablabla\</p>\r\n\<p> \</p>\r\n\<p>\<strong>someone someone\</strong>\<br />GLPI Development\</p>\r\n\<p>\</em>\</p>\r\n\<p> \</p>
+
+You may use the 'initial text content' or the 'After filter XXX text and copy/paste it to https://regex101.com/#pcre in order to test you regex. Where XXX is the name of the applied filter.
+
+
