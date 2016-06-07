@@ -19,11 +19,15 @@ It's advised to set a name and comments for each filter.
 
 Let's see an example of filter now:
 
-TO_DO: example
+1. Example
+
+You have the following kind of signature:
+
+[[images/signature example.png]]
 
 You may also use this type to define what replacements should be made inside Tickets and Followups descriptions.
 
-Example: you want to replace three (or more) empty lines by only two...
+1. Example: you want to replace three (or more) empty lines by only two...
 
     regexp: /(\\r\\n){3,}/ui
 
