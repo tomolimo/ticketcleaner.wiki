@@ -6,7 +6,7 @@ Welcome to the ticketcleaner wiki!
 
 **Thank you**
 
-# Ticket Filters
+# [[Ticket Filters]]
 
 ## [[Ticket Content filters]]
 
