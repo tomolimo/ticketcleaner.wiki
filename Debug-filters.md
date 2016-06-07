@@ -19,6 +19,7 @@ if the signature is something like:
 
 > _No employee or agent of the Company is authorized to enter into any legally binding Agreement by e-mail or by any other electronic means unless that Agreement is expressly confirmed as part of a final contract issued in writing by an authorized Representative of the Company. is used as a trademark. In any cases the Company’s General Terms and Conditions and any other documents referred in the Company’s offer shall exclusively apply to business relationships. This message and any attachments are confidential, for the exclusive use of the addressee and may be legally privileged. Any other distribution, use or reproduction is unauthorized and prohibited._
 
+The filter regex will be: `/[a-z ]+\(“the Company”\).*?prohibited\./ui`
 
 Then you may get in the TicketCleaner.log file something like:
 
