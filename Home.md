@@ -38,3 +38,4 @@ For each picture file (excluded or not) attached to (or embedded into) emails a 
 
 Beware that this log file may grow and may become large enough to prevent correct running of GLPI: then check the size of this file on a regular time basis in order to prevent any stop of GLPI (you may also use the Circular Log core feature).
 
+## [[Plugin translation]]
