@@ -4,7 +4,7 @@ The plugin implements a debug feature that permits to trace filter actions on ti
 
 To activate this mode, you have to switch GLPi into 'Debug mode' (only 'super-admin' can do that).
 
-And the result of this is that each time a filter is applied it will trace into the 'TicketCleaner.log' file (which is in glpi `/files/_log/` folder) the result of the filter.
+And the result of this is that each time a filter is applied it will trace into the 'TicketCleaner.log' file (which is in glpi `/files/_log/` folder) the result of the filters.
 
 ## Example:
 
