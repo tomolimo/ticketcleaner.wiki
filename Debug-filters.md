@@ -1,6 +1,6 @@
 ## How to debug (test) filters?
 
-The plugin implements a debug feature that permit to trace filter actions on ticket content.
+The plugin implements a debug feature that permits to trace filter actions on ticket content.
 
 To activate this mode, you switch GLPi into 'Debug mode' (only 'super-admin' can do that).
 
