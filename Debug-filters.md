@@ -2,8 +2,10 @@
 
 The plugin implements a debug feature that permits to trace filter actions on ticket content.
 
-To activate this mode, you have to switch GLPi into 'Debug mode' (only 'super-admin' can do that).
-
+To activate this mode, you have to switch GLPI into 'Debug mode' (only 'super-admin' can do that).
+Beware that the GLPI debug mode is only active for super-admin users, and of course it is not active with the cron...
+If you are you trying to integrate emails? Then, you may run the mailgate manually from the 'automatic actions', and such the debug mode will be active (if enable in your super-admin profile).
+    
 And the result of this is that each time a filter is applied it will trace into the 'TicketCleaner.log' file (which is in glpi `/files/_log/` folder) the result of the filters.
 
 ## Example:
