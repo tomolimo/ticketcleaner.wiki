@@ -10,7 +10,7 @@ And the result of this is that each time a filter is applied it will trace into 
 
 ## Example:
 
-if the signature is something like:
+if you want to filter an email signature which looks like:
 
 > **Someone Someone**
 
@@ -31,6 +31,6 @@ Then you may get in the TicketCleaner.log file something like:
 > 2016-06-07 11:33:00 [2@FRY07689]
 > <br>	After filter: Main TXT	 text: \<p>blablablabla\</p>\r\n\<p> \</p>\r\n\<p>blablabla\</p>\r\n\<p> \</p>\r\n\<p>\<strong>someone someone\</strong>\<br />GLPI Development\</p>\r\n\<p>\</em>\</p>\r\n\<p> \</p>
 
-You may use the 'initial text content' or the 'After filter XXX text and copy/paste it to https://regex101.com/#pcre in order to test you regex. Where XXX is the name of the applied filter.
+You may use the 'initial text content' or the 'After filter XXX text and copy/paste it to https://regex101.com/#pcre in order to test your regex. Where XXX is the name of the applied filter.
 
 
